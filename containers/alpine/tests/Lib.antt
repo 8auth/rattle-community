@@ -1,0 +1,14 @@
+from std.Path use ap, refl, ◌≡◌
+
+data Count : Type 0 where
+  none : Count
+  more : Count → Count
+
+join : Count → Count → Count
+join none b = b
+join (more a) b = more (join a b)
+
+join_none : (a : Count) → join a none ≡ a
+unfolding join
+join_none none = refl
+join_none (more a) = ap more (join_none a)

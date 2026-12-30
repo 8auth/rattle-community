@@ -1,0 +1,3 @@
+tested_version=0.1.0-preview.4-alpine.1
+tested_image=sha256:5f39972216bdbb14de8b6c4858208e3b8a5ed116ce03e8de1bda2d783a930f43
+tested_sources=sha256:f26b4c250f4ca7d6304d0294a1b31e825fd136ce92b4a63b92d7645672c50bf6

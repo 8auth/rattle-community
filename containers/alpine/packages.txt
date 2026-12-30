@@ -1,0 +1,10 @@
+bash
+python3
+git
+make
+gcc
+musl-dev
+gdb
+gcompat
+libgcc
+ca-certificates-bundle

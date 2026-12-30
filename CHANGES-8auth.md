@@ -10,3 +10,4 @@ Every commit of ours on this branch is listed below with its reason, and a file 
 ## Our commits
 
 - **List our changes in `CHANGES-8auth.md`.** It adds this file and touches nothing else.
+- **Add `containers/alpine/`, the recipe of our Alpine image.** `ghcr.io/8auth/rattle:0.1.0-preview.4-alpine.1` takes the Rattle Foundation's released archive of `v0.1.0-preview.4` as it is and adds Alpine with development tools. The layout follows the Rattle Foundation's container files (Apache-2.0). It changes no file of theirs.

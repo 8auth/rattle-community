@@ -1,0 +1,4 @@
+The layout of this image (/opt/rattle, /work, the user, HOME, ANTT_CACHE_DIR and the labels) follows
+the container files of the Rattle Foundation, https://github.com/rattle-foundation/containers,
+which are under the Apache License 2.0. I changed the base to Alpine, added development tools,
+and wrote the build as a script.
